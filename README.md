@@ -3,7 +3,7 @@
 <div id="header" align="center">
   
 # 🌟 Welcome to Sreesha's World of Innovation! 🌟
-### Data × Knowledge | Ic × Systems | Learning in Public
+### Circuits × Knowledge |Embedded Systems | Learning in Public
 <br>
 
 </div>
@@ -15,11 +15,11 @@
 ### 💫 About Me
 
 - 💼 I'm an ECE Engineer working on AI-related technologies
-- 🎓 Education: B.Tech in AI & Data Science *(update with your college)*
-- 💡 Expertise: Data Science, Machine Learning, Deep Learning, Advanced AI Techniques  
+- 🎓 Education: B.Tech in ELECTRONICS AND ENGINEERING  *(update with your college)*
+- 💡 Expertise:
 - 🤝 Collaborations: Open to projects, internships, and open-source contributions  
 - 👯 I'm looking to collaborate with open source enthusiasts
-- 🥅 2026 Goals: Learn Full Stack, AI, and strengthen DSA
+- 🥅 2026 Goals:
 
 <br>
 </div>
